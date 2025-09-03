@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Example query",
+    "strategy": {
+      "name": "mwx-vesting",
+      "params": {
+        "address": "0xf4715684B8a7AB8e6508BE8be50ddcb5026c20B2",
+        "decimals": 18
+      }
+    },
+    "network": "84532",
+    "addresses": [
+      "0xe48b87e9064255aBb87F0788fc5B9222CddbC1cF",
+      "0x95dF4Fc5d0c3b55Eb24C271c3a77520B5a239605",
+      "0x805aF07ABc42Da2A1A7F28561bb2aee744Ece892"
+    ],
+    "snapshot": 30572211
+  }
+]
