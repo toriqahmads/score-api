@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Example query",
+    "strategy": {
+      "name": "mwx-staking",
+      "params": {
+        "address": "0x00999074B081E20010696955B7FCdfA699C76163",
+        "decimals": 18
+      }
+    },
+    "network": "84532",
+    "addresses": [
+      "0xc4806B252f430CCA3DC6dA1edc21c39614426B66",
+      "0x95dF4Fc5d0c3b55Eb24C271c3a77520B5a239605",
+      "0x805aF07ABc42Da2A1A7F28561bb2aee744Ece892"
+    ],
+    "snapshot": 30572211
+  }
+]
